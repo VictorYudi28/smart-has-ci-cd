@@ -1,0 +1,25 @@
+name: Smart HAS CI/CD
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout do código
+      uses: actions/checkout@v3
+
+    - name: Instalar dependências (simulado)
+      run: echo "Instalando dependências..."
+
+    - name: Executar testes automatizados (simulado)
+      run: echo "Executando testes..."
+
+    - name: Deploy para Oracle (simulado)
+      run: echo "Deploy do back-end para Oracle executado com sucesso"
+
+    - name: Gerar relatório de execução (simulado)
+      run: echo "Relatório gerado: todos os passos concluídos com sucesso"
